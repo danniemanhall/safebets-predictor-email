@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-14 17:00 UTC",
+  "generated_at": "2026-12-01 18:33 UTC",
   "data": "live",
   "assets": [
     "BTC",
@@ -10,10 +10,12 @@
     "LINK",
     "NVDA",
     "TSLA",
+    "AAPL",
     "MSFT",
     "AMZN",
     "META",
     "GOOGL",
+    "NFLX",
     "AMD",
     "MU",
     "AVGO",
@@ -31,26 +33,26 @@
     "refit": 63
   },
   "skip": [],
-  "predictions": 41211,
-  "tile_per_coin": 46.044,
+  "predictions": 45247,
+  "tile_per_coin": 42.738,
   "models": {
     "ens": {
       "label": "News + price ensemble",
-      "per_coin": 35.74,
-      "diff": -10.304,
+      "per_coin": 33.775,
+      "diff": -8.963,
       "months": 27,
-      "lo": -14.763,
-      "hi": -5.845,
+      "lo": -13.952,
+      "hi": -3.974,
       "both_halves": false,
       "won": false
     },
     "lin": {
       "label": "News-only linear",
-      "per_coin": 43.747,
-      "diff": -2.296,
+      "per_coin": 41.191,
+      "diff": -1.547,
       "months": 27,
-      "lo": -5.366,
-      "hi": 0.773,
+      "lo": -3.921,
+      "hi": 0.827,
       "both_halves": false,
       "won": false
     }
